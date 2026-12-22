@@ -1,29 +1,21 @@
 # N3rbha
 
-> Tech videos in Gulf Arabic, in my own voice.
-
-![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+> Tech content in Gulf Arabic, in my own voice.
 
 ## Overview
 
-A video project that explains technology the way people talk in the Gulf.
+A content project I started to explain technology in simple words, the way people talk in the Gulf, so people can benefit.
 
-## Features
+## What it offers
 
-- Scenes are built with code
-- Sound effects match each scene, with no background music
-- Its own name, logo and colours
-- Still in the works
+- Short videos that make tech ideas easy to follow
+- Gulf Arabic, the way people talk
+- My own voice, and I make the content myself
+- Its own name, identity and social accounts
 
-## How it works
+## Follow N3rbha
 
-```mermaid
-flowchart LR
-    A[Script] --> B[Voice recording]
-    B[Voice recording] --> C[Scenes in Remotion]
-    C[Scenes in Remotion] --> D[Sound effects]
-    D[Sound effects] --> E[Video]
-```
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/n3rbha) [![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@n3rbha) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@n3rbha) [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/n3rbha)
 
 ## Screenshots
 
@@ -33,9 +25,3 @@ flowchart LR
 <td width="50%" align="center"><img src="images/n3b.jpg" alt="Icon"><br><sub>Icon</sub></td>
 </tr>
 </table>
-
-## Tech stack
-
-- Remotion
-- TypeScript
-- React
