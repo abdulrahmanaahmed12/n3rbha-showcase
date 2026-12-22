@@ -1,17 +1,22 @@
 # N3rbha
 
-> Tech content in Gulf Arabic, in my own voice.
+> Tech made simple, in Gulf Arabic.
 
-## Overview
+## The idea
 
-A content project I started to explain technology in simple words, the way people talk in the Gulf, so people can benefit.
+Tech is everywhere, but it’s rarely explained in a way everyone can follow.
 
-## What it offers
+## What I did
 
-- Short videos that make tech ideas easy to follow
-- Gulf Arabic, the way people talk
-- My own voice, and I make the content myself
-- Its own name, identity and social accounts
+I founded N3rbha, a content project that turns complex tech into short, clear explanations people can actually use.
+
+## Offers
+
+Short, clear videos you can use every day.
+
+## The goal
+
+To help people: anyone can understand tech and benefit from it, whatever their experience.
 
 ## Follow N3rbha
 
